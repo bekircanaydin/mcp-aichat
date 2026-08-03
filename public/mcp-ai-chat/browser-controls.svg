@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="32.5423" height="7.50976" viewBox="0 0 32.5423 7.50976" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Browser Controls" clip-path="url(#clip0_0_17)">
+<circle id="Option - Expand" cx="28.7875" cy="3.755" r="3.59843" fill="#27CA40" stroke="#3EAF3F" stroke-width="0.312907"/>
+<circle id="Option - Minimize" cx="16.2711" cy="3.755" r="3.59843" fill="#FFC130" stroke="#E1A325" stroke-width="0.312907"/>
+<circle id="Option - Close" cx="3.75488" cy="3.75488" r="3.59843" fill="#FF6058" stroke="#E14942" stroke-width="0.312907"/>
+</g>
+<defs>
+<clipPath id="clip0_0_17">
+<rect width="32.5423" height="7.50976" fill="white"/>
+</clipPath>
+</defs>
+</svg>
